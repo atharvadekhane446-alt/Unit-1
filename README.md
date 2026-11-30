@@ -4,7 +4,7 @@
 
 A console-based, menu-driven prototype that stores student records, searches them, and calculates average marks and grades. The emphasis of this unit is **logical reasoning**: the program was designed through problem analysis, algorithms, flowcharts and pseudocode *before* any Python was written.
 
-- **Author:** Khushi Pansare (Roll No. 48)
+- **Author:** atharv dekhane (Roll No. 1001)
 - **Language:** Python 3.8+ (no external libraries)
 
 ## Features
